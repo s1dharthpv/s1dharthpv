@@ -6,8 +6,8 @@
 I build apps on the Frappe framework and publish the parts other teams can reuse. All five apps are open source (MIT) and on the Frappe Marketplace.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/s1dharthpv/s1dharthpv/output/fleet-dark.svg">
-  <img src="https://raw.githubusercontent.com/s1dharthpv/s1dharthpv/output/fleet-light.svg" alt="Fleet status: one tile per app with its latest version, stars and how recently it was updated, generated from the GitHub API." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/s1dharthpv/s1dharthpv/output/fleet-dark.svg?v=2">
+  <img src="https://raw.githubusercontent.com/s1dharthpv/s1dharthpv/output/fleet-light.svg?v=2" alt="Fleet status: one tile per app with its latest version, stars and how recently it was updated, generated from the GitHub API." width="100%">
 </picture>
 
 ## Frappe Marketplace apps
