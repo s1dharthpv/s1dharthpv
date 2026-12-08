@@ -7,6 +7,7 @@ If any call fails the script exits with an error instead of drawing wrong number
 Usage: python3 scripts/fleet.py OUTPUT_DIR
 """
 import base64
+import math
 import json
 import re
 import subprocess
@@ -99,7 +100,18 @@ def build(theme, c, rows, stamp):
         accent = c[r["accent"]]
         led = c["led_ok"] if r["days"] <= 30 else c["led_mid"] if r["days"] <= 90 else c["grey"]
         led_class = "led" if r["days"] <= 30 else ""
-        star_word = "star" if r["stars"] == 1 else "stars"
+        # small star icon + count, top right of the tile
+        digits = str(r["stars"])
+        scx, scy = x + TW - 18 - len(digits) * 9.5 - 12, Y0 + 40
+        pts = []
+        for k in range(10):
+            ang = math.radians(-90 + 36 * k)
+            rad = 8 if k % 2 == 0 else 3.4
+            pts.append(f"{scx + rad * math.cos(ang):.1f},{scy + rad * math.sin(ang):.1f}")
+        star = (
+            f'<polygon points="{" ".join(pts)}" fill="{c["muted"]}"/>'
+            f'<text class="m" x="{x + TW - 18}" y="{Y0 + 46}" font-size="16" font-weight="600" text-anchor="end">{digits}</text>'
+        )
         tiles.append(
             f'<g><rect class="card" x="{x}" y="{Y0}" width="{TW}" height="{TH}" rx="12"/>'
             f'<rect x="{x + 18}" y="{Y0 + 16}" width="34" height="5" rx="2.5" fill="{accent}"/>'
@@ -108,8 +120,7 @@ def build(theme, c, rows, stamp):
             f'<text class="m" x="{x + 18}" y="{Y0 + 99}" font-size="13">{esc(r["caption"])}</text>'
             f'<circle class="{led_class}" cx="{x + 22}" cy="{Y0 + 122}" r="5" fill="{led}"/>'
             f'<text class="t" x="{x + 36}" y="{Y0 + 127}" font-size="14">{esc(r["pushed"])}</text>'
-            f'<text class="m" x="{x + TW - 16}" y="{Y0 + 127}" font-size="14" text-anchor="end">{r["stars"]} {star_word}</text>'
-            f'<text class="m" x="{x + 18}" y="{Y0 + 148}" font-size="13">{esc(r["compat"])}</text></g>'
+            f'<text class="m" x="{x + 18}" y="{Y0 + 148}" font-size="13">{esc(r["compat"])}</text>{star}</g>'
         )
     total_w = X0 * 2 + 5 * TW + 4 * GAP
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {total_w} {Y0 + TH + 28}" width="{total_w}" height="{Y0 + TH + 28}" role="img" aria-labelledby="title desc">
