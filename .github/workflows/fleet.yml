@@ -1,6 +1,7 @@
 name: Fleet status
 
-# Rebuilds the "Fleet status" dashboard shown on the profile from GitHub's own API.
+# Rebuilds the hero and the "Fleet status" dashboard shown on the profile from GitHub's own API.
+# Apps come from apps.json plus any public repo of yours that carries the topic named there.
 # The generated SVGs are force-pushed to the `output` branch (one commit, no history),
 # so nothing generated ever lands on `main`.
 
@@ -8,6 +9,12 @@ on:
   schedule:
     - cron: "17 2 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - apps.json
+      - scripts/**
+      - .github/workflows/fleet.yml
 
 permissions:
   contents: write
@@ -24,10 +31,16 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Generate the dashboard
+      - name: Build the hero and the dashboard
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/fleet.py out
+        run: python3 scripts/build.py out
+
+      - name: Check the apps table in the README
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/table.py --check || echo "::warning title=Apps table is out of date::A README cannot update itself. Run python3 scripts/table.py --write and open a pull request."
 
       - name: Publish to the output branch
         env:

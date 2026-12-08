@@ -1,0 +1,46 @@
+{
+  "owner": "s1dharthpv",
+  "topic": "frappe-marketplace-app",
+  "apps": [
+    {
+      "repo": "launch_check",
+      "name": "Launch Check",
+      "stage": "go-live",
+      "accent": "green",
+      "compat": "ERPNext v16",
+      "summary": "Finds go-live problems before you post real transactions: opening balances, missing company defaults, stock without valuation, duplicate customers and suppliers. Read-only."
+    },
+    {
+      "repo": "prefill",
+      "name": "Prefill",
+      "stage": "daily entry",
+      "accent": "violet",
+      "compat": "Frappe v16",
+      "summary": "Save a filled form as a preset and apply it to a new one in one click, with a preview of what will change before anything is filled."
+    },
+    {
+      "repo": "fieldbook",
+      "name": "Fieldbook",
+      "stage": "handover",
+      "accent": "amber",
+      "compat": "Frappe and ERPNext v15, v16",
+      "summary": "Download an Excel spec sheet for any DocType: every field with its type, required rule and an example, custom fields included."
+    },
+    {
+      "repo": "floorgraph",
+      "name": "Floorgraph",
+      "stage": "shop floor",
+      "accent": "orange",
+      "compat": "ERPNext v15, v16",
+      "summary": "Governed action-graph MES layer for ERPNext: OEE, downtime, finite-capacity scheduling with a drag-to-reschedule Gantt."
+    },
+    {
+      "repo": "closeout",
+      "name": "Closeout",
+      "stage": "year end",
+      "accent": "blue",
+      "compat": "ERPNext v16",
+      "summary": "A read-only pre-flight checklist before you post a Period Closing Voucher: drafts, unreconciled bank transactions, repost jobs, unbooked depreciation, stale exchange rates."
+    }
+  ]
+}
