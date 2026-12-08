@@ -22,13 +22,13 @@ flowchart LR
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/s1dharthpv/floorgraph"><img src="https://raw.githubusercontent.com/s1dharthpv/floorgraph/main/docs/screenshots/shop-floor.jpg" width="100%" alt="Floorgraph shop floor dashboard"></a>
+<a href="https://github.com/s1dharthpv/floorgraph"><img src="assets/card-floorgraph.png" width="100%" alt="Floorgraph shop floor dashboard"></a>
 <br><b>Floorgraph</b><br>
 ERPNext tracks Work Orders and Job Cards, but not OEE or why a machine stopped. Log downtime on the shop floor, get daily OEE per workstation, and schedule with a drag-to-reschedule Gantt.<br>
 ERPNext v15 and v16. <a href="https://github.com/s1dharthpv/floorgraph">Repo</a> / <a href="https://cloud.frappe.io/marketplace/apps/floorgraph">Marketplace</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/s1dharthpv/prefill"><img src="https://raw.githubusercontent.com/s1dharthpv/prefill/main/docs/images/preview-overwrite.png" width="100%" alt="Prefill preview before applying"></a>
+<a href="https://github.com/s1dharthpv/prefill"><img src="assets/card-prefill.png" width="100%" alt="Prefill preview before applying"></a>
 <br><b>Prefill</b><br>
 Save a filled form as a preset and apply it to a new one in one click, with a preview of what will change before anything is filled.<br>
 Frappe v16. <a href="https://github.com/s1dharthpv/prefill">Repo</a> / <a href="https://cloud.frappe.io/marketplace/apps/prefill">Marketplace</a>
@@ -36,13 +36,13 @@ Frappe v16. <a href="https://github.com/s1dharthpv/prefill">Repo</a> / <a href="
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/s1dharthpv/fieldbook"><img src="https://raw.githubusercontent.com/s1dharthpv/fieldbook/main/docs/screenshots/fieldbook-page.png" width="100%" alt="Fieldbook export page"></a>
+<a href="https://github.com/s1dharthpv/fieldbook"><img src="assets/card-fieldbook.png" width="100%" alt="Fieldbook export page"></a>
 <br><b>Fieldbook</b><br>
 Pick a DocType, click Export, get an Excel spec sheet: every field with its type, required rule and an example, custom fields included. Hand it to a vendor or auditor.<br>
 Frappe and ERPNext v15 and v16. <a href="https://github.com/s1dharthpv/fieldbook">Repo</a> / <a href="https://cloud.frappe.io/marketplace/apps/fieldbook">Marketplace</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/s1dharthpv/closeout"><img src="https://raw.githubusercontent.com/s1dharthpv/closeout/main/screenshots/03-close-readiness-checklist.png" width="100%" alt="Closeout Close Readiness checklist"></a>
+<a href="https://github.com/s1dharthpv/closeout"><img src="assets/card-closeout.png" width="100%" alt="Closeout Close Readiness checklist"></a>
 <br><b>Closeout</b><br>
 A read-only pre-flight checklist before you post a Period Closing Voucher: drafts, unreconciled bank transactions, repost jobs, unbooked depreciation and stale exchange rates.<br>
 ERPNext v16. <a href="https://github.com/s1dharthpv/closeout">Repo</a> / <a href="https://cloud.frappe.io/marketplace/apps/closeout">Marketplace</a>
@@ -50,7 +50,7 @@ ERPNext v16. <a href="https://github.com/s1dharthpv/closeout">Repo</a> / <a href
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/s1dharthpv/launch_check"><img src="https://raw.githubusercontent.com/s1dharthpv/launch_check/main/screenshots/01-launch-readiness-problems.png" width="100%" alt="Launch Check readiness report"></a>
+<a href="https://github.com/s1dharthpv/launch_check"><img src="assets/card-launch-check.png" width="100%" alt="Launch Check readiness report"></a>
 <br><b>Launch Check</b><br>
 A read-only report that finds go-live problems before you post real transactions: opening balances, missing company defaults, stock without valuation, duplicate customers and suppliers.<br>
 ERPNext v16. <a href="https://github.com/s1dharthpv/launch_check">Repo</a> / <a href="https://cloud.frappe.io/marketplace/apps/launch_check">Marketplace</a>
