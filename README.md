@@ -1,9 +1,9 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="Sidharth P V, Frappe / ERPNext developer. ERPNext at the centre with five apps around it in lifecycle order: Launch Check at go-live, Prefill for daily entry, Fieldbook for handover, Floorgraph on the shop floor, Closeout at year end." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/s1dharthpv/s1dharthpv/output/hero-dark.svg?v=3">
+  <img src="https://raw.githubusercontent.com/s1dharthpv/s1dharthpv/output/hero-light.svg?v=3" alt="Sidharth P V, Frappe / ERPNext developer, with ERPNext at the centre and my Frappe Marketplace apps around it." width="100%">
 </picture>
 
-I build apps on the Frappe framework and publish the parts other teams can reuse. All five apps are open source (MIT) and on the Frappe Marketplace.
+I build apps on the Frappe framework and publish the parts other teams can reuse. They are open source and on the Frappe Marketplace.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/s1dharthpv/s1dharthpv/output/fleet-dark.svg?v=2">
@@ -12,6 +12,7 @@ I build apps on the Frappe framework and publish the parts other teams can reuse
 
 ## Frappe Marketplace apps
 
+<!-- apps:start -->
 | App | What it does | Links |
 |---|---|---|
 | Launch Check | Finds go-live problems before you post real transactions: opening balances, missing company defaults, stock without valuation, duplicate customers and suppliers. Read-only. | [Repo](https://github.com/s1dharthpv/launch_check) / [Marketplace](https://cloud.frappe.io/marketplace/apps/launch_check) |
@@ -19,6 +20,7 @@ I build apps on the Frappe framework and publish the parts other teams can reuse
 | Fieldbook | Download an Excel spec sheet for any DocType: every field with its type, required rule and an example, custom fields included. | [Repo](https://github.com/s1dharthpv/fieldbook) / [Marketplace](https://cloud.frappe.io/marketplace/apps/fieldbook) |
 | Floorgraph | Governed action-graph MES layer for ERPNext: OEE, downtime, finite-capacity scheduling with a drag-to-reschedule Gantt. | [Repo](https://github.com/s1dharthpv/floorgraph) / [Marketplace](https://cloud.frappe.io/marketplace/apps/floorgraph) |
 | Closeout | A read-only pre-flight checklist before you post a Period Closing Voucher: drafts, unreconciled bank transactions, repost jobs, unbooked depreciation, stale exchange rates. | [Repo](https://github.com/s1dharthpv/closeout) / [Marketplace](https://cloud.frappe.io/marketplace/apps/closeout) |
+<!-- apps:end -->
 
 Issues and feedback are welcome on each repo.
 
