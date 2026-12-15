@@ -20,6 +20,7 @@ I build apps on the Frappe framework and publish the parts other teams can reuse
 | Fieldbook | Download an Excel spec sheet for any DocType: every field with its type, required rule and an example, custom fields included. | [Repo](https://github.com/s1dharthpv/fieldbook) / [Marketplace](https://cloud.frappe.io/marketplace/apps/fieldbook) |
 | Floorgraph | Governed action-graph MES layer for ERPNext: OEE, downtime, finite-capacity scheduling with a drag-to-reschedule Gantt. | [Repo](https://github.com/s1dharthpv/floorgraph) / [Marketplace](https://cloud.frappe.io/marketplace/apps/floorgraph) |
 | Closeout | A read-only pre-flight checklist before you post a Period Closing Voucher: drafts, unreconciled bank transactions, repost jobs, unbooked depreciation, stale exchange rates. | [Repo](https://github.com/s1dharthpv/closeout) / [Marketplace](https://cloud.frappe.io/marketplace/apps/closeout) |
+| StageSafe | Turn a restored production backup into a safe staging site: isolates email and integrations, stops the scheduler, then masks personal data and secrets. | [Repo](https://github.com/s1dharthpv/stagesafe) / [Marketplace](https://cloud.frappe.io/marketplace/apps/stagesafe) |
 <!-- apps:end -->
 
 Issues and feedback are welcome on each repo.

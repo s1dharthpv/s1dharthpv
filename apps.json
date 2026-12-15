@@ -41,6 +41,14 @@
       "accent": "blue",
       "compat": "ERPNext v16",
       "summary": "A read-only pre-flight checklist before you post a Period Closing Voucher: drafts, unreconciled bank transactions, repost jobs, unbooked depreciation, stale exchange rates."
+    },
+    {
+      "repo": "stagesafe",
+      "name": "StageSafe",
+      "stage": "staging",
+      "accent": "teal",
+      "compat": "Frappe v15, v16",
+      "summary": "Turn a restored production backup into a safe staging site: isolates email and integrations, stops the scheduler, then masks personal data and secrets."
     }
   ]
 }
