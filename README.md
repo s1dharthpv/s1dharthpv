@@ -15,6 +15,7 @@ I build apps on the Frappe framework and publish the parts other teams can reuse
 <!-- apps:start -->
 | App | What it does | Links |
 |---|---|---|
+| Nila AI | An ERPNext assistant that works inside your rules: role-based tools, drafts a person reviews and applies, daily checks for problems, evidence with every answer. It never submits, approves, cancels or deletes anything. | [Repo](https://github.com/s1dharthpv/nila-ai) / [Marketplace](https://cloud.frappe.io/marketplace/apps/nila-ai) |
 | Launch Check | Finds go-live problems before you post real transactions: opening balances, missing company defaults, stock without valuation, duplicate customers and suppliers. Read-only. | [Repo](https://github.com/s1dharthpv/launch_check) / [Marketplace](https://cloud.frappe.io/marketplace/apps/launch_check) |
 | Prefill | Save a filled form as a preset and apply it to a new one in one click, with a preview of what will change before anything is filled. | [Repo](https://github.com/s1dharthpv/prefill) / [Marketplace](https://cloud.frappe.io/marketplace/apps/prefill) |
 | Fieldbook | Download an Excel spec sheet for any DocType: every field with its type, required rule and an example, custom fields included. | [Repo](https://github.com/s1dharthpv/fieldbook) / [Marketplace](https://cloud.frappe.io/marketplace/apps/fieldbook) |

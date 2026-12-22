@@ -3,6 +3,14 @@
   "topic": "frappe-marketplace-app",
   "apps": [
     {
+      "repo": "nila-ai",
+      "name": "Nila AI",
+      "stage": "assistant",
+      "accent": "pink",
+      "compat": "Frappe v16",
+      "summary": "An ERPNext assistant that works inside your rules: role-based tools, drafts a person reviews and applies, daily checks for problems, evidence with every answer. It never submits, approves, cancels or deletes anything."
+    },
+    {
       "repo": "launch_check",
       "name": "Launch Check",
       "stage": "go-live",
