@@ -36,11 +36,11 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/build.py out
 
-      - name: Check the apps table in the README
+      - name: Check the app cards in the README
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          python3 scripts/table.py --check || echo "::warning title=Apps table is out of date::A README cannot update itself. Run python3 scripts/table.py --write and open a pull request."
+          python3 scripts/table.py --check || echo "::warning title=App cards are out of date::A README cannot update itself. Run python3 scripts/table.py --write and open a pull request."
 
       - name: Publish to the output branch
         env:
