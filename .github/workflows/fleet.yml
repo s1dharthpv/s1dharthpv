@@ -1,6 +1,6 @@
-name: Fleet status
+name: Profile graphics
 
-# Rebuilds the hero and the "Fleet status" dashboard shown on the profile from GitHub's own API.
+# Rebuilds the hero shown on the profile from GitHub's own API.
 # Apps come from apps.json plus any public repo of yours that carries the topic named there.
 # The generated SVGs are force-pushed to the `output` branch (one commit, no history),
 # so nothing generated ever lands on `main`.
@@ -31,7 +31,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Build the hero and the dashboard
+      - name: Build the hero
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/build.py out
@@ -52,5 +52,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add .
-          git commit -q -m "Fleet status $(date -u +%F)"
+          git commit -q -m "Profile graphics $(date -u +%F)"
           git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output

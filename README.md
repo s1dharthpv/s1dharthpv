@@ -1,8 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:25A0FF,100:00C98D&height=240&section=header&text=Sidharth%20P%20V&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Frappe%20%2F%20ERPNext%20Developer&descSize=20&descAlignY=58" width="100%" alt="Sidharth P V, Frappe and ERPNext developer">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=30&height=240&section=header&text=Sidharth%20P%20V&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Frappe%20%2F%20ERPNext%20Developer&descSize=20&descAlignY=58" width="100%" alt="Sidharth P V, Frappe and ERPNext developer">
 
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=00F2FE&center=true&vCenter=true&width=750&height=50&lines=Frappe+and+ERPNext+developer;Open+source+apps+on+Frappe+Marketplace;Full+stack%3A+Python%2C+React%2C+Next.js%2C+TypeScript;Open+source%2C+built+to+be+reused">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=0089FF&center=true&vCenter=true&width=750&height=50&lines=Frappe+and+ERPNext+developer;Open+source+apps+on+Frappe+Marketplace;Full+stack%3A+Python%2C+React%2C+Next.js%2C+TypeScript;Open+source%2C+built+to+be+reused" alt="Frappe and ERPNext developer. Open source apps on Frappe Marketplace. Full stack: Python, React, Next.js, TypeScript. Open source, built to be reused">
+</picture>
 
 <p>
 <a href="https://sidharth-portfolio.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
@@ -27,17 +30,18 @@ stack: [Python, Frappe, JavaScript, TypeScript, React, Next.js, MariaDB]
 - I take on ERPNext customisation, integrations and custom apps.
 - I also do full stack web work with React, Next.js, TypeScript and Python.
 
-## Tech stack
+## Tech stack and toolbelt
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,js,ts,react,nextjs,git,github" alt="Python, JavaScript, TypeScript, React, Next.js, Git, GitHub">
+<img src="https://skillicons.dev/icons?i=py,js,ts,react,nextjs,mongodb,firebase,docker,postman,git,github,vscode&perline=12" alt="Python, JavaScript, TypeScript, React, Next.js, MongoDB, Firebase, Docker, Postman, Git, GitHub, VS Code">
 
 <br>
 
 <img src="https://img.shields.io/badge/Frappe-0089FF?style=for-the-badge&logo=frappe&logoColor=white" alt="Frappe">
 <img src="https://img.shields.io/badge/ERPNext-0089FF?style=for-the-badge&logo=erpnext&logoColor=white" alt="ERPNext">
 <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB">
+<img src="https://img.shields.io/badge/Bruno-F4AA41?style=for-the-badge&logo=bruno&logoColor=black" alt="Bruno">
 
 </div>
 
@@ -126,13 +130,6 @@ stack: [Python, Frappe, JavaScript, TypeScript, React, Next.js, MariaDB]
 
 Issues and feedback are welcome on each repo.
 
-## Fleet status
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/s1dharthpv/s1dharthpv/output/fleet-dark.svg?v=2">
-  <img src="https://raw.githubusercontent.com/s1dharthpv/s1dharthpv/output/fleet-light.svg?v=2" alt="Fleet status: one tile per app with its latest version, stars and how recently it was updated, generated from the GitHub API." width="100%">
-</picture>
-
 ## GitHub activity
 
 <div align="center">
@@ -162,6 +159,6 @@ I take on ERPNext and Frappe work. The quickest way to reach me is a message on 
 <a href="https://www.linkedin.com/in/sidharth-thamban17/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
 <a href="https://sidharth-portfolio.vercel.app/"><img src="https://img.shields.io/badge/SEE_MY_PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:25A0FF,100:00C98D&height=120&section=footer" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=30&height=120&section=footer" width="100%" alt="">
 
 </div>
