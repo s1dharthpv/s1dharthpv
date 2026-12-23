@@ -1,4 +1,4 @@
-"""Build the hero and fleet dashboard SVGs into OUTPUT_DIR.
+"""Build the hero SVGs into OUTPUT_DIR.
 
 Usage:
     python3 scripts/build.py OUTPUT_DIR            # live data from GitHub
@@ -10,7 +10,6 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import common  # noqa: E402
-import fleet  # noqa: E402
 import hero  # noqa: E402
 
 
@@ -24,12 +23,11 @@ def main():
     else:
         apps = common.collect()
     hero.build(apps, out)
-    fleet.build(apps, out)
     print(f"built {len(apps)} apps:")
     for a in apps:
         print(f"  {a['name']:<14} {a['version']:<14} {a['caption']:<11} {a['stars']} stars, {a['pushed']}, stage={a['stage']}, accent={a['accent']}")
     if len(apps) > common.MAX_HERO_APPS:
-        print(f"note: the hero shows the first {common.MAX_HERO_APPS}; the dashboard shows all {len(apps)}")
+        print(f"note: the hero shows the first {common.MAX_HERO_APPS} of {len(apps)}")
 
 
 main()

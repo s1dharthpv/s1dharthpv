@@ -66,7 +66,7 @@ def build_one(name, c, apps):
         )
     total = len(apps)
     more = (
-        f'<text class="m" x="66" y="322" font-size="17">{n} shown here, all {total} in the dashboard below.</text>'
+        f'<text class="m" x="66" y="322" font-size="17">{n} shown here, all {total} listed below.</text>'
         if total > n
         else ""
     )
