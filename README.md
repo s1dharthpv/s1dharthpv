@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=30&height=240&section=header&text=Sidharth%20P%20V&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Frappe%20%2F%20ERPNext%20Developer&descSize=20&descAlignY=58" width="100%" alt="Sidharth P V, Frappe and ERPNext developer">
+<img src="https://raw.githubusercontent.com/s1dharthpv/s1dharthpv/main/banner/header.svg" width="100%" alt="Sidharth P V, Frappe and ERPNext developer">
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=00F2FE&center=true&vCenter=true&width=750&height=50&lines=Frappe+and+ERPNext+developer;Open+source+apps+on+Frappe+Marketplace;Full+stack%3A+Python%2C+React%2C+Next.js%2C+TypeScript;Open+source%2C+built+to+be+reused">
@@ -38,10 +38,7 @@ stack: [Python, Frappe, JavaScript, TypeScript, React, Next.js, MariaDB]
 
 <br>
 
-<img src="https://img.shields.io/badge/Frappe-0089FF?style=for-the-badge&logo=frappe&logoColor=white" alt="Frappe">
-<img src="https://img.shields.io/badge/ERPNext-0089FF?style=for-the-badge&logo=erpnext&logoColor=white" alt="ERPNext">
-<img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB">
-<img src="https://img.shields.io/badge/Bruno-F4AA41?style=for-the-badge&logo=bruno&logoColor=black" alt="Bruno">
+<img src="https://raw.githubusercontent.com/s1dharthpv/s1dharthpv/main/icons/stack.svg" alt="Frappe, ERPNext, MariaDB, Bruno">
 
 </div>
 
@@ -159,6 +156,6 @@ I take on ERPNext and Frappe work. The quickest way to reach me is a message on 
 <a href="https://www.linkedin.com/in/sidharth-thamban17/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
 <a href="https://sidharth-portfolio.vercel.app/"><img src="https://img.shields.io/badge/SEE_MY_PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=30&height=120&section=footer" width="100%" alt="">
+<img src="https://raw.githubusercontent.com/s1dharthpv/s1dharthpv/main/banner/footer.svg" width="100%" alt="">
 
 </div>
