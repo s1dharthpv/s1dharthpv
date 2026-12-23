@@ -44,8 +44,8 @@ stack: [Python, Frappe, JavaScript, TypeScript, React, Next.js, MariaDB]
 ## Frappe Marketplace apps
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/s1dharthpv/s1dharthpv/output/hero-dark.svg?v=3">
-  <img src="https://raw.githubusercontent.com/s1dharthpv/s1dharthpv/output/hero-light.svg?v=3" alt="Sidharth P V, Frappe / ERPNext developer, with ERPNext at the centre and my Frappe Marketplace apps around it." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/s1dharthpv/s1dharthpv/output/hero-dark.svg?v=4">
+  <img src="https://raw.githubusercontent.com/s1dharthpv/s1dharthpv/output/hero-light.svg?v=4" alt="ERPNext at the centre and my Frappe Marketplace apps around it." width="100%">
 </picture>
 
 <!-- apps:start -->
@@ -138,8 +138,8 @@ Issues and feedback are welcome on each repo.
 <div align="center">
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=s1dharthpv&show_icons=true&hide_border=true&theme=github_dark">
-<img src="https://github-readme-stats.vercel.app/api?username=s1dharthpv&show_icons=true&hide_border=true&theme=default" alt="GitHub stats" height="175">
+<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=s1dharthpv&show_icons=true&hide_rank=true&hide_border=true&theme=github_dark">
+<img src="https://github-readme-stats.vercel.app/api?username=s1dharthpv&show_icons=true&hide_rank=true&hide_border=true&theme=default" alt="GitHub stats" height="175">
 </picture>
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=s1dharthpv&layout=compact&hide_border=true&theme=github_dark">

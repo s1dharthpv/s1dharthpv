@@ -6,10 +6,10 @@ Handles 1 to MAX_HERO_APPS apps, spaced evenly clockwise from the top in the ord
 import math
 from pathlib import Path
 
-from common import MAX_HERO_APPS, THEMES, count_word
+from common import MAX_HERO_APPS, THEMES
 
 W, H = 1200, 380
-CX, CY, R = 905, 190, 128
+CX, CY, R = 600, 190, 128
 CENTER_R = 46
 
 
@@ -18,7 +18,7 @@ def esc(s):
 
 
 def label_pos(sin_a, cos_a, x, y):
-    """Where the two label lines go, and how they anchor, so nothing crosses the ring or the name."""
+    """Where the two label lines go, and how they anchor, so nothing crosses the ring."""
     if abs(sin_a) < 0.25:  # near the top or bottom: centred above or below
         if cos_a > 0:
             return x, y - 38, y - 20, "middle"
@@ -65,7 +65,6 @@ def build_one(name, c, apps):
             f'<text class="m" x="{lx:.1f}" y="{y2:.1f}" font-size="16" text-anchor="{anchor}">{esc(app["stage"])}</text>'
         )
     total = len(apps)
-    noun = "app" if total == 1 else "apps"
     more = (
         f'<text class="m" x="66" y="322" font-size="17">{n} shown here, all {total} in the dashboard below.</text>'
         if total > n
@@ -76,10 +75,6 @@ def build_one(name, c, apps):
 <title id="title">Sidharth P V, Frappe / ERPNext developer</title>
 <desc id="desc">{esc(desc)}</desc>
 <style>{''.join(css)}</style>
-<text class="t" x="64" y="160" font-size="64" font-weight="700">Sidharth P V</text>
-<text class="m" x="66" y="210" font-size="30">Frappe / ERPNext developer</text>
-<text class="m" x="66" y="256" font-size="22">{count_word(total)} {noun} around one ERPNext.</text>
-<text class="m" x="66" y="292" font-size="20">Kochi, India</text>
 {more}
 <circle class="ring" cx="{CX}" cy="{CY}" r="{R}"/>
 <circle class="pulse" cx="{CX}" cy="{CY}" r="{CENTER_R}"/>
